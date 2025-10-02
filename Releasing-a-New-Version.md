@@ -1,4 +1,4 @@
-# New Version
+# Pre-checks 
 
 A new release has been prepared and is up to date with the 'dev' branch. Some things to check before proceeding:
 
