@@ -1,1 +1,1 @@
-Welcome to the pythtb wiki!
+Welcome to the PythTB wiki! Here you can find pages related to contributing and using the code. They serve as a reference for FAQs, common pitfalls or issues, and general guidance for developers and users. If you have a question that can't be answered here or in the documentation, post a question in Discussions!
