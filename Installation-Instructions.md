@@ -1,4 +1,4 @@
-# Installation Instructions
+# Installing with `conda`
 
 This is a step-by-step guide to installing the latest version of PythTB, particularly useful for developers who would like an editable version of PythTB.
 
