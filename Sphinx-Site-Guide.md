@@ -1,5 +1,5 @@
 ## Sphinx
-Sphinx is a static documentation generator. You write the webpages in reStructuredText (.rst) or Myst Markdown (.md), and Sphinx converts them into HTML. It can also inspect Python modules (autodoc) and convert the docstrings into HTML.
+Sphinx is a static documentation generator. You write the webpages in reStructuredText (.rst) or Myst Markdown (.md), and Sphinx converts them into HTML. It can also inspect Python modules (autodoc) and convert the docstrings into HTML. Sphinx also supports pre-built themes for .css styling. We use the [PyData theme](https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html).
 
 __Features:__
 
@@ -42,7 +42,7 @@ make html
 
 Below are guidelines for each part of the workflow.
 
-## 1. Writing Docstrings
+## Writing Docstrings
 
 We use NumPy-styled docstrings (see [numpydoc](https://numpydoc.readthedocs.io/en/latest/format.html). Sphinx parses this using numpydoc + autodoc. Sphinx is very picky with the syntax of the docstrings. Below is an example describing each part of the docstring: 
 
@@ -150,9 +150,9 @@ Using `` :math:`$x+y$` ``, or
     x + y
 ```
 
-Sphinx is sensitive to the syntax details and the documentation will not render correctly if the expected syntax is broken. Some of this syntax is .rst (the double dots, math blocks), see [Sphinx's description of reStructured Text](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#rst-primer). Notice some things about the documentation in general
+Sphinx is sensitive to the syntax details and the documentation will not render correctly if the expected syntax is broken. Some of this syntax is .rst (e.g., the double dots and math blocks); see [Sphinx's description of reStructured Text](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#rst-primer). Notice some things about the documentation in general
 
-- The indendation level.
+- The indentation level.
 - The extra lines around the math block and the `..versionadded` etc. 
 - Backticks surrounding .rst `` :meth:`function` ``
 - The raw string prefix behind the opening triple quotes `r"""` . This will treat backslashes literally instead as the start of an escape sequence.
@@ -160,7 +160,7 @@ Sphinx is sensitive to the syntax details and the documentation will not render 
 
 ### General style
 
-For guidance on the style of numpy docstrings, see the [numpydoc reference](https://numpydoc.readthedocs.io/en/latest/format.html#overview). Generally we expect,
+For guidance on the style of numpy docstrings, see the [numpydoc reference](https://numpydoc.readthedocs.io/en/latest/format.html#overview) or [this example](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_numpy.html#example-numpy). Generally, we expect,
 
 - The order of the sections should be consistent throughout the documentation, and follow the order written above.
 - Imperative tone (“Compute X”, not “Computes X”)
