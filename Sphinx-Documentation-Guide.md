@@ -7,7 +7,7 @@ __Features:__
 - Builds HTML
 - Supports cross-references, math, and theming
 - Uses autodoc to pull docstrings directly from source code
-- Uses autosummary to generate stub pages for modules/classes/functions 
+- Uses [autosummary](https://www.sphinx-doc.org/en/master/usage/extensions/autosummary.html) to generate stub pages for modules/classes/functions 
 
 The result is a static site served to users.
 
