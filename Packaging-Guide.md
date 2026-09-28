@@ -16,34 +16,6 @@ It is the canonical place to specify:
 
 It is required for modern Python packaging workflows and provides a standardized interface for tools like PyPI, pip, and conda-forge to build the package from source. See [this guide for information on writing pyproject.toml](https://packaging.python.org/en/latest/guides/writing-pyproject-toml/).
 
-## When to bump version?
-
-Follow semantic versioning
-
-```
-PATCH (X.Y.Z → X.Y.Z+1)
-Bugfixes only
-MINOR (X.Y.Z → X.Y+1.0)
-New features, no breaking changes
-MAJOR (X.Y.Z → X+1.0.0)
-Breaking API changes
-```
-
-Inclusion criteria for a release
-
-Before tagging:
-- [ ] Tests pass locally
-- [ ] Docs build locally
-- [ ] No unresolved deprecation notes
-- [ ] Changelog updated
-- [ ] Version incremented in pyproject.toml
-- [ ] Update docs/local/release/release.rst. 
-- [ ] Add a folder in docs/local/release/ver_ABC for the old version of the package,
-put in the `.tar.gz file`. of the old version.
-- [ ] Update versions in docs/source/conf.py.
-
-If a release changes behavior, update relevant docstrings and tutorials.
-
 ## Releasing on PyPI
 
 Once a new version is ready for release to PyPI, follow these steps:
