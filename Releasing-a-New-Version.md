@@ -1,4 +1,32 @@
-# Pre-checks 
+## When to bump version?
+
+Follow semantic versioning
+
+```
+PATCH (X.Y.Z → X.Y.Z+1)
+Bugfixes only
+MINOR (X.Y.Z → X.Y+1.0)
+New features, no breaking changes
+MAJOR (X.Y.Z → X+1.0.0)
+Breaking API changes
+```
+
+Inclusion criteria for a release
+
+Before tagging:
+- [ ] Tests pass locally
+- [ ] Docs build locally
+- [ ] No unresolved deprecation notes
+- [ ] Changelog updated
+- [ ] Version incremented in pyproject.toml
+- [ ] Update docs/local/release/release.rst. 
+- [ ] Add a folder in docs/local/release/ver_ABC for the old version of the package,
+put in the `.tar.gz file`. of the old version.
+- [ ] Update versions in docs/source/conf.py.
+
+If a release changes behavior, update relevant docstrings and tutorials.
+
+## Pre-checks 
 
 A new release has been prepared and is up to date with the 'dev' branch. Some things to check before proceeding:
 
